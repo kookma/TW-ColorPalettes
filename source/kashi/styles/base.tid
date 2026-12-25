@@ -1,0 +1,23 @@
+tags: $:/tags/Stylesheet
+title: $:/themes/kookma/kashi/styles/base
+type: text/vnd.tiddlywiki
+
+/* add your plugin CSS rules here */
+
+/* editor toolbar buttons */
+.tc-editor-toolbar button,
+.tc-editor-toolbar button.tc-btn-invisible {
+  border-radius: 3px;
+  background: <<colour tiddler-editor-background>>;
+  color: <<colour foreground>>;
+  fill: <<colour foreground>>;
+  border: 1px solid <<colour tiddler-editor-border>>;
+}
+
+.tc-editor-toolbar button:hover,
+.tc-editor-toolbar button:active {
+  border-color: <<colour primary>>;
+  background: <<colour primary>>;
+  color: <<colour background>>;
+  fill: <<colour background>>;
+}

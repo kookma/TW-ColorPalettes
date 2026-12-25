@@ -1,0 +1,29 @@
+tags: $:/tags/Stylesheet
+title: $:/themes/kookma/kashi/styles/tabs-button
+type: text/vnd.tiddlywiki
+
+/* Horizontal tabs */
+.tc-tab-buttons button.tc-tab-selected {
+    background: none;
+    border: none;
+    border-bottom: 2px solid <<colour primary>>;
+    font-weight: bold;
+    color: <<colour primary>>;
+}
+
+/* Vertical tabs */
+.tc-tab-buttons.tc-vertical button.tc-tab-selected {
+    background: none;
+    border: none;
+    font-weight: bold;
+    color: <<colour primary>>;
+}
+
+/* Sidebar tabs */
+.tc-sidebar-lists .tc-tab-buttons button.tc-tab-selected {
+    background: none;
+    border: none;
+    border-bottom: 1px solid <<colour primary>>;
+    font-weight: bold;
+    color: <<colour primary>>;
+}

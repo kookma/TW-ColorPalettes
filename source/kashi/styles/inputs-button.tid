@@ -1,0 +1,85 @@
+tags: $:/tags/Stylesheet
+title: $:/themes/kookma/kashi/styles/inputs-button
+type: text/vnd.tiddlywiki
+
+\rules only filteredtranscludeinline transcludeinline macrodef macrocallinline
+
+/* Flat TiddlyWiki UI — palette-driven.
+   All colors come from the active palette via <<colour ...>>.
+   No hard-coded hex values. */
+
+/* =====================================================================
+   Flat inputs
+   ===================================================================== */
+input[type="text"],
+input[type="search"],
+input[type="number"],
+input[type="password"],
+input[type="email"],
+input[type="url"],
+input[type="tel"],
+input:not([type]),
+textarea,
+select {
+    appearance: none;
+    -webkit-appearance: none;
+    background: <<colour background>>;
+    color: <<colour foreground>>;
+    border: 1px solid <<colour tiddler-border>>;
+    border-radius: 4px;
+    box-shadow: none;
+    padding: .25em .5em;
+}
+
+input:hover,
+textarea:hover,
+select:hover,
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: <<colour primary>>;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    outline: none;
+}
+
+/* =====================================================================
+   Flat buttons
+   (everything except invisible, boxed, rounded, and tab buttons)
+   ===================================================================== */
+button:not(.tc-btn-invisible):not(.tc-btn-boxed):not(.tc-btn-rounded):not(.tc-tab-buttons button) {
+    appearance: none;
+    -webkit-appearance: none;
+    background: <<colour code-background>>;
+    color: <<colour foreground>>;
+    fill: <<colour foreground>>;
+    border: 1px solid <<colour button-border>>;
+    border-radius: 4px;
+    box-shadow: none;
+    transition: background .15s, border-color .15s;
+}
+
+button:not(.tc-btn-invisible):not(.tc-btn-boxed):not(.tc-btn-rounded):not(.tc-tab-buttons button):hover {
+    background: <<colour primary>>;
+    border-color: <<colour button-border>>;
+    color: <<colour button-foreground>>;
+    fill: <<colour button-foreground>>;
+}
+
+button:not(.tc-btn-invisible):not(.tc-btn-boxed):not(.tc-btn-rounded):not(.tc-tab-buttons button):disabled {
+    opacity: .55;
+}
+
+/* =====================================================================
+   Search box
+   ===================================================================== */
+.tc-search input[type="search"] {
+    width: 20em;
+}
+
+.tc-advanced-search input[type="search"] {
+    width: 70%;
+}

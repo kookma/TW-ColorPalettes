@@ -1,0 +1,16 @@
+{
+    "title": "$:/themes/kookma/kashi",
+    "version": "0.1.0",
+    "stability": "STABILITY_1_EXPERIMENTAL",
+    "name": "Kashi",
+    "description": "Colorful palettes with flat UI",
+    "author": "Mohammad Rahmani",
+    "source": "",
+    "list": "readme license history",
+    "plugin-priority": "",
+    "parent-plugin": "",
+    "dependents": "$:/themes/tiddlywiki/vanilla",
+    "plugin-type": "theme",
+    "core-version": ">=5.0.0",
+    "packaged-by": "Gatha on 26th December 2026, 01:11:18"
+}

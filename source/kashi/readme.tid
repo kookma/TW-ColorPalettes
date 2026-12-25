@@ -1,0 +1,14 @@
+tags: 
+title: $:/themes/kookma/kashi/readme
+type: text/vnd.tiddlywiki
+
+; Kashi theme
+Kashi is a TiddlyWiki theme pack built on the Vanilla theme. It provides seven carefully tuned light and dark color palettes — Niloufar, Earthy Dopamine, Modus, and Neonize — for comfortable long-form reading and note-taking, plus optional flat-UI styling for buttons, inputs, and other interface elements. Choose a palette in ''Control Panel → Appearance → Palette''.
+
+Five palettes offer WCAG AA warm and medium contrast, while two Modus palettes provide WCAG AAA high contrast.
+
+;Code and demo
+For learning plugin features, syntax, tutorials, and examples, see the plugin demo and code pages:
+
+* Demo: https://kookma.github.io/TW-Kashi/
+* Code: https://github.com/kookma/TW-Kashi
